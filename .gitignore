@@ -73,3 +73,32 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Unity
+/DB_APPLEGAME/[Ll]ibrary/
+/DB_APPLEGAME/[Tt]emp/
+/DB_APPLEGAME/[Oo]bj/
+/DB_APPLEGAME/[Bb]uild/
+/DB_APPLEGAME/[Bb]uilds/
+/DB_APPLEGAME/[Ll]ogs/
+/DB_APPLEGAME/[Uu]ser[Ss]ettings/
+/DB_APPLEGAME/[Mm]emoryCaptures/
+/DB_APPLEGAME/[Rr]ecordings/
+
+# Visual Studio
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.tmp
+*.pdb
+
+# Python 서버
+/AppleServer/
+
+# 기타
+*.log
+.DS_Store
+Thumbs.db
